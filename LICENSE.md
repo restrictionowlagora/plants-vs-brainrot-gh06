@@ -1,4 +1,4 @@
-
+Get ahead in plants vs brainrots with elite plants vs brainrots Scripts, featuring auto-farm and auto-collect. Download now to dominate every match with ease and confidence,
 
 
 
